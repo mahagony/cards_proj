@@ -1,0 +1,5 @@
+[path]
+source =
+    src
+    .tox/*/site-packages
+    venv/site-packages
